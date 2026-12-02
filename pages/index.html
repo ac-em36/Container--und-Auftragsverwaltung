@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152d29">
+  <meta name="description" content="Zwei vorführbare Portfolio-Projekte: Containerverwaltung und automatisierte Rechnungsvorbereitung.">
+  <title>Kreislauf · Projektvorführung</title>
+  <style>
+    :root { font-family: "Segoe UI", Arial, sans-serif; color: #233e32; background: #f3f6f1; font-synthesis: none; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1100px; margin: auto; padding: 45px 30px 30px; }
+    a { color: inherit; }
+    .brand { display: flex; align-items: center; gap: 12px; font-size: 1.65rem; font-weight: 650; letter-spacing: -.8px; }
+    .brand svg { width: 34px; height: 34px; color: #547e3e; }
+    .brand small { display: block; font-size: .625rem; letter-spacing: 1.5px; font-weight: 500; margin-top: 5px; color: #708666; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .tag { padding: 7px 10px; border: 1px solid #d5e0cb; background: #ebf2e3; border-radius: 6px; color: #577345; font-size: .8125rem; }
+    .intro { padding: 68px 0 34px; }
+    .eyebrow { font-size: .75rem; letter-spacing: 1.7px; color: #718768; font-weight: 600; }
+    h1 { font-size: clamp(2rem, 5vw, 3.25rem); letter-spacing: -1.5px; font-weight: 650; line-height: 1.18; margin: 14px 0 20px; }
+    h1 span { color: #5d8a44; }
+    .intro > p:last-child { max-width: 620px; font-size: 1rem; line-height: 1.8; color: #6c8062; }
+    .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .project { padding: 30px; border: 1px solid #dfe7d7; border-radius: 16px; background: #fff; text-decoration: none; display: flex; flex-direction: column; min-width: 0; }
+    .project:hover { border-color: #9eb68a; box-shadow: 0 5px 25px #344c1e0a; }
+    .project:focus-visible { outline: 3px solid #91ad7b; outline-offset: 4px; }
+    .project-icon { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 12px; background: #edf4e4; color: #739355; margin-bottom: 24px; }
+    .project-icon svg { width: 30px; height: 30px; }
+    h2 { font-size: 1.5rem; letter-spacing: -.5px; font-weight: 600; margin: 0 0 13px; }
+    .project p { font-size: .9375rem; line-height: 1.8; color: #7a8d6e; margin: 0; }
+    .project ul { padding-left: 19px; margin: 22px 0 27px; color: #63814f; line-height: 2; font-size: .875rem; }
+    .open { margin-top: auto; padding: 12px 16px; border-radius: 7px; align-self: flex-start; background: #28684f; color: #fff; font-size: .875rem; font-weight: 550; }
+    .project.dark { background: #19372c; border-color: #19372c; color: #f3f6ed; }
+    .dark .project-icon { background: #2a4736; color: #b7d88d; }
+    .dark p, .dark ul { color: #b3c5a5; }
+    .dark .open { color: #25421c; background: #cce5ad; }
+    .note { padding: 22px 24px; border: 1px solid #dfe8d6; border-radius: 10px; margin-top: 26px; background: #edf3e6; line-height: 1.8; font-size: .875rem; color: #708960; }
+    .note strong { color: #506d3d; }
+    footer { display: flex; justify-content: space-between; gap: 15px; padding: 30px 0 0; color: #839876; font-size: .75rem; line-height: 1.8; }
+    @media (max-width: 700px) { main { padding: 26px 20px; } .intro { padding-top: 46px; } .projects { grid-template-columns: 1fr; gap: 18px; } .project { padding: 25px; } .tag { font-size: .6875rem; } footer { flex-direction: column; gap: 4px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header><div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8a8 8 0 0 1 14 0m0-5v5h-5M19 16a8 8 0 0 1-14 0m0 5v-5h5"/></svg><span>kreislauf<small>PORTFOLIO-PROJEKTE</small></span></div><span class="tag">Bedienbare Browser-Demos</span></header>
+    <section class="intro"><p class="eyebrow">SOFTWARE FÜR DEN BETRIEBSALLTAG</p><h1>Container planen.<br><span>Abrechnung vorbereiten.</span></h1><p>Zwei zusammengehörende Projekte für die Entsorgungsbranche. Direkt im Browser ausprobieren – auch auf dem Handy.</p></section>
+    <div class="projects">
+      <a class="project" href="./containerverwaltung/"><span class="project-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h20l-2 10H4L2 9Zm3 0V5h14v4M7 12v4m5-4v4m5-4v4"/></svg></span><h2>Containerverwaltung</h2><p>Aufträge anlegen, Termine koordinieren und den Bearbeitungsstand nachvollziehen.</p><ul><li>Suche und kombinierbare Filter</li><li>Containergrößen und Statusverlauf</li><li>CSV-Export der Aufträge</li></ul><span class="open">Containerverwaltung öffnen</span></a>
+      <a class="project dark" href="./automatisierung/"><span class="project-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H5v20h14V7l-5-5Zm0 0v5h5M8 11h8m-8 4h8m-8 3h5"/></svg></span><h2>Auftragsautomatisierung</h2><p>Abgeschlossene Aufträge prüfen und Rechnungsvorschläge für die Freigabe vorbereiten.</p><ul><li>Prüflauf und Klärungsfälle vorführen</li><li>Rechnungsvorschläge freigeben</li><li>Business-Central-Übertragung simulieren</li></ul><span class="open">Automatisierung öffnen</span></a>
+    </div>
+    <aside class="note"><strong>Vorführung mit fiktiven Daten.</strong> Änderungen bleiben im jeweiligen Browser. Die täglichen Hintergrundaufgaben und die dauerhafte Datenbank gehören zur Python-Version des Projekts. Hier lassen sich Oberfläche und Abläufe simulieren; es werden keine echten Rechnungen übertragen.</aside>
+    <footer><span>Kreislauf · Container- und Auftragsverwaltung</span><span>Python · FastAPI · JavaScript · SQLite</span></footer>
+  </main>
+</body>
+</html>

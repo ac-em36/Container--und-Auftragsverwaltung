@@ -1,0 +1,87 @@
+Beide Projekte auf GitHub hochladen und auf dem Handy zeigen
+
+Die Vorbereitung ist fertig. Der Ordner docs enthaelt eine Startseite und
+zwei Browser-Demos: Containerverwaltung und Auftragsautomatisierung.
+Die Python-Projekte bleiben ebenfalls im Repository enthalten.
+
+1. Ein leeres Repository auf GitHub anlegen
+
+   https://github.com/new oeffnen und bei deinem Konto anmelden.
+   Repository name: zum Beispiel container-und-auftragsverwaltung
+   Sichtbarkeit: Public, damit GitHub Pages auch mit GitHub Free nutzbar ist.
+   README, .gitignore und Lizenz bei diesem Schritt nicht hinzufuegen.
+   Auf Create repository klicken.
+
+2. Beide Projekte hochladen
+
+   Im Hauptordner dieses Projekts github_hochladen.cmd doppelklicken.
+   Den HTTPS-Link des gerade angelegten Repositorys eingeben.
+   Beispiel: https://github.com/DEIN-NAME/container-und-auftragsverwaltung
+   Falls ein Anmeldefenster erscheint, bei GitHub anmelden.
+
+   Die Startdatei baut die Browser-Demos, bereitet die Dateien mit Git vor
+   und laedt sie hoch. Die virtuellen Python-Umgebungen, Datenbanken und
+   lokalen Bildschirmaufnahmen werden durch .gitignore ausgeschlossen.
+
+3. GitHub Pages einschalten
+
+   Auf GitHub das Repository oeffnen.
+   Settings > Pages aufrufen.
+   Unter Build and deployment bei Source auswaehlen: Deploy from a branch.
+   Branch: main
+   Folder: /docs
+   Auf Save klicken.
+
+4. Die Seite auf dem Handy oeffnen
+
+   Sobald die Veroeffentlichung fertig ist, zeigt GitHub Pages den Link an.
+   Die Adresse folgt diesem Muster:
+   https://DEIN-NAME.github.io/container-und-auftragsverwaltung/
+
+   Auf dem Handy oeffnen und als Lesezeichen speichern.
+   Ueber die Startseite lassen sich beide Projekte oeffnen.
+   Auf jeder Demo-Seite gibt es Projekte und Demo zuruecksetzen.
+
+Was auf GitHub Pages funktioniert
+
+Containerverwaltung:
+Auftraege anlegen und bearbeiten, Status aendern, suchen und filtern,
+Containergroessen ansehen und CSV-Dateien exportieren.
+
+Auftragsautomatisierung:
+Jetzt pruefen, Klaerungsfaelle korrigieren, Vorschlaege freigeben,
+Uebertragung und Fehlerfaelle simulieren, JSON-Dateien herunterladen
+und die Einstellung des taeglichen Zeitplans zeigen.
+
+Die Browser-Demos speichern Aenderungen nur im jeweiligen Browser.
+Auf dem Handy sind die Aenderungen vom Computer deshalb nicht automatisch
+vorhanden. Mit Demo zuruecksetzen lassen sich die Beispiele neu starten.
+
+Die taegliche Hintergrundaufgabe wird auf GitHub Pages nicht ausgefuehrt.
+Sie gehoert zur Python-Version. In der Vorfuehrung kannst du erklaeren,
+dass der Python-Server den Zeitplan prueft und die Aufgabe taeglich startet.
+Auf der GitHub-Seite wird der Ablauf ueber Jetzt pruefen simuliert.
+
+Spaetere Aenderungen veroeffentlichen
+
+Nach Codeaenderungen erneut github_hochladen.cmd starten und denselben
+Repository-Link verwenden. Die Browser-Demos werden neu gebaut und
+GitHub Pages veroeffentlicht den aktualisierten docs-Ordner automatisch.
+
+Falls du den Upload lieber selbst in PowerShell ausfuehren moechtest
+
+PowerShell im Hauptordner dieses Projekts oeffnen und nacheinander:
+
+python scripts/build_pages.py
+git init -b main
+git add .
+git commit -m "Add container management and automation demos"
+git remote add origin https://github.com/DEIN-NAME/DEIN-REPOSITORY.git
+git push -u origin main
+
+DEIN-NAME und DEIN-REPOSITORY durch die eigenen Angaben ersetzen.
+Wenn origin bereits eingerichtet ist, git remote add nicht erneut ausfuehren.
+Danach GitHub Pages wie oben beschrieben auf main / docs einstellen.
+
+Offizielle Anleitung:
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site

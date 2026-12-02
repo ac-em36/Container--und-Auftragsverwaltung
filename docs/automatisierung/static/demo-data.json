@@ -1,0 +1,390 @@
+{
+  "schema": 1,
+  "kind": "automation",
+  "options": {
+    "sizes": [
+      3,
+      5,
+      7,
+      10,
+      20,
+      30,
+      40
+    ],
+    "waste_types": [
+      "Bauschutt",
+      "Baumischabfall",
+      "Grünschnitt",
+      "Altholz",
+      "Metallschrott",
+      "Papier & Pappe"
+    ],
+    "order_statuses": {
+      "planned": "Geplant",
+      "delivered": "Gestellt",
+      "completed": "Abgeschlossen",
+      "cancelled": "Storniert"
+    },
+    "draft_statuses": {
+      "unprocessed": "Ungeprüft",
+      "blocked": "Klärungsbedarf",
+      "ready": "Zur Freigabe",
+      "approved": "Freigegeben",
+      "transferred": "In Demo übertragen"
+    },
+    "integration_mode": "simulation",
+    "currency": "EUR"
+  },
+  "orders": [
+    {
+      "id": 1,
+      "number": "AU-00001",
+      "customer_name": "Bauwerk West GmbH",
+      "customer_number": "10001",
+      "container_size": 7,
+      "waste_type": "Bauschutt",
+      "delivery_date": "2026-11-25",
+      "pickup_date": "2026-12-02",
+      "status": "completed",
+      "notes": "Fiktiver Demoauftrag. Abrechnung mit Beispielpauschalen.",
+      "version": 1,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "updated_at": "2026-12-02T21:39:21.950750+00:00"
+    },
+    {
+      "id": 2,
+      "number": "AU-00002",
+      "customer_name": "Gartenbau Linden",
+      "customer_number": "10002",
+      "container_size": 5,
+      "waste_type": "Grünschnitt",
+      "delivery_date": "2026-11-25",
+      "pickup_date": "2026-12-02",
+      "status": "completed",
+      "notes": "Fiktiver Demoauftrag. Abrechnung mit Beispielpauschalen.",
+      "version": 1,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "updated_at": "2026-12-02T21:39:21.950750+00:00"
+    },
+    {
+      "id": 3,
+      "number": "AU-00003",
+      "customer_name": "Hofmann Innenausbau",
+      "customer_number": "10003",
+      "container_size": 10,
+      "waste_type": "Baumischabfall",
+      "delivery_date": "2026-11-25",
+      "pickup_date": "2026-12-02",
+      "status": "completed",
+      "notes": "Fiktiver Demoauftrag. Abrechnung mit Beispielpauschalen.",
+      "version": 1,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "updated_at": "2026-12-02T21:39:21.950750+00:00"
+    },
+    {
+      "id": 4,
+      "number": "AU-00004",
+      "customer_name": "Wohnbau Ruhrtal",
+      "customer_number": "10004",
+      "container_size": 20,
+      "waste_type": "Baumischabfall",
+      "delivery_date": "2026-11-25",
+      "pickup_date": "2026-12-02",
+      "status": "completed",
+      "notes": "Fiktiver Demoauftrag. Abrechnung mit Beispielpauschalen.",
+      "version": 1,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "updated_at": "2026-12-02T21:39:21.950750+00:00"
+    },
+    {
+      "id": 5,
+      "number": "AU-00005",
+      "customer_name": "Tischlerei Morgenrot",
+      "customer_number": "",
+      "container_size": 7,
+      "waste_type": "Altholz",
+      "delivery_date": "2026-11-25",
+      "pickup_date": "2026-12-02",
+      "status": "completed",
+      "notes": "Fiktiver Demoauftrag. Abrechnung mit Beispielpauschalen.",
+      "version": 1,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "updated_at": "2026-12-02T21:39:21.950750+00:00"
+    },
+    {
+      "id": 6,
+      "number": "AU-00006",
+      "customer_name": "Metallbau Ruhrbogen",
+      "customer_number": "10006",
+      "container_size": 30,
+      "waste_type": "Metallschrott",
+      "delivery_date": "2026-11-25",
+      "pickup_date": "2026-12-02",
+      "status": "completed",
+      "notes": "Fiktiver Demoauftrag. Abrechnung mit Beispielpauschalen.",
+      "version": 1,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "updated_at": "2026-12-02T21:39:21.950750+00:00"
+    },
+    {
+      "id": 7,
+      "number": "AU-00007",
+      "customer_name": "Privatkunde Sommer",
+      "customer_number": "10007",
+      "container_size": 3,
+      "waste_type": "Bauschutt",
+      "delivery_date": "2026-11-25",
+      "pickup_date": null,
+      "status": "completed",
+      "notes": "Fiktiver Demoauftrag. Abrechnung mit Beispielpauschalen.",
+      "version": 1,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "updated_at": "2026-12-02T21:39:21.950750+00:00"
+    },
+    {
+      "id": 8,
+      "number": "AU-00008",
+      "customer_name": "Logistik Westpark",
+      "customer_number": "10008",
+      "container_size": 40,
+      "waste_type": "Papier & Pappe",
+      "delivery_date": "2026-11-25",
+      "pickup_date": "2026-12-02",
+      "status": "completed",
+      "notes": "Fiktiver Demoauftrag. Abrechnung mit Beispielpauschalen.",
+      "version": 1,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "updated_at": "2026-12-02T21:39:21.950750+00:00"
+    },
+    {
+      "id": 9,
+      "number": "AU-00009",
+      "customer_name": "Quartier am Bach",
+      "customer_number": "10009",
+      "container_size": 10,
+      "waste_type": "Baumischabfall",
+      "delivery_date": "2026-11-25",
+      "pickup_date": "2026-12-02",
+      "status": "delivered",
+      "notes": "Fiktiver Demoauftrag. Abrechnung mit Beispielpauschalen.",
+      "version": 1,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "updated_at": "2026-12-02T21:39:21.950750+00:00"
+    },
+    {
+      "id": 10,
+      "number": "AU-00010",
+      "customer_name": "Grünraum Kollektiv",
+      "customer_number": "10010",
+      "container_size": 20,
+      "waste_type": "Grünschnitt",
+      "delivery_date": "2026-11-25",
+      "pickup_date": "2026-12-02",
+      "status": "planned",
+      "notes": "Fiktiver Demoauftrag. Abrechnung mit Beispielpauschalen.",
+      "version": 1,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "updated_at": "2026-12-02T21:39:21.950750+00:00"
+    }
+  ],
+  "tariffs": [
+    {
+      "id": 1,
+      "container_size": 7,
+      "waste_type": "Bauschutt",
+      "delivery_cents": 12900,
+      "pickup_cents": 8900,
+      "disposal_cents": 17500,
+      "delivery_code": "DEMO-STELLUNG",
+      "pickup_code": "DEMO-ABHOLUNG",
+      "disposal_code": "DEMO-ENTSORGUNG",
+      "version": 1
+    },
+    {
+      "id": 2,
+      "container_size": 5,
+      "waste_type": "Grünschnitt",
+      "delivery_cents": 9500,
+      "pickup_cents": 7500,
+      "disposal_cents": 6900,
+      "delivery_code": "DEMO-STELLUNG",
+      "pickup_code": "DEMO-ABHOLUNG",
+      "disposal_code": "DEMO-ENTSORGUNG",
+      "version": 1
+    },
+    {
+      "id": 3,
+      "container_size": 10,
+      "waste_type": "Baumischabfall",
+      "delivery_cents": 14900,
+      "pickup_cents": 9900,
+      "disposal_cents": 28500,
+      "delivery_code": "DEMO-STELLUNG",
+      "pickup_code": "DEMO-ABHOLUNG",
+      "disposal_code": "DEMO-ENTSORGUNG",
+      "version": 1
+    },
+    {
+      "id": 4,
+      "container_size": 20,
+      "waste_type": "Baumischabfall",
+      "delivery_cents": 19900,
+      "pickup_cents": 12900,
+      "disposal_cents": 45000,
+      "delivery_code": "DEMO-STELLUNG",
+      "pickup_code": "DEMO-ABHOLUNG",
+      "disposal_code": "DEMO-ENTSORGUNG",
+      "version": 1
+    },
+    {
+      "id": 5,
+      "container_size": 7,
+      "waste_type": "Altholz",
+      "delivery_cents": 11900,
+      "pickup_cents": 8900,
+      "disposal_cents": 14500,
+      "delivery_code": "DEMO-STELLUNG",
+      "pickup_code": "DEMO-ABHOLUNG",
+      "disposal_code": "DEMO-ENTSORGUNG",
+      "version": 1
+    },
+    {
+      "id": 6,
+      "container_size": 30,
+      "waste_type": "Metallschrott",
+      "delivery_cents": 24900,
+      "pickup_cents": 14900,
+      "disposal_cents": null,
+      "delivery_code": "DEMO-STELLUNG",
+      "pickup_code": "DEMO-ABHOLUNG",
+      "disposal_code": "DEMO-ENTSORGUNG",
+      "version": 1
+    },
+    {
+      "id": 7,
+      "container_size": 3,
+      "waste_type": "Bauschutt",
+      "delivery_cents": 8900,
+      "pickup_cents": 6900,
+      "disposal_cents": 9500,
+      "delivery_code": "DEMO-STELLUNG",
+      "pickup_code": "DEMO-ABHOLUNG",
+      "disposal_code": "DEMO-ENTSORGUNG",
+      "version": 1
+    },
+    {
+      "id": 8,
+      "container_size": 40,
+      "waste_type": "Papier & Pappe",
+      "delivery_cents": 29900,
+      "pickup_cents": 19900,
+      "disposal_cents": 7900,
+      "delivery_code": "DEMO-STELLUNG",
+      "pickup_code": "DEMO-ABHOLUNG",
+      "disposal_code": "DEMO-ENTSORGUNG",
+      "version": 1
+    },
+    {
+      "id": 9,
+      "container_size": 20,
+      "waste_type": "Grünschnitt",
+      "delivery_cents": 19900,
+      "pickup_cents": 12900,
+      "disposal_cents": 16500,
+      "delivery_code": "DEMO-STELLUNG",
+      "pickup_code": "DEMO-ABHOLUNG",
+      "disposal_code": "DEMO-ENTSORGUNG",
+      "version": 1
+    }
+  ],
+  "events": [
+    {
+      "id": 10,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "level": "info",
+      "action": "order_created",
+      "order_id": 10,
+      "message": "Demoauftrag angelegt."
+    },
+    {
+      "id": 9,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "level": "info",
+      "action": "order_created",
+      "order_id": 9,
+      "message": "Demoauftrag angelegt."
+    },
+    {
+      "id": 8,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "level": "info",
+      "action": "order_created",
+      "order_id": 8,
+      "message": "Demoauftrag angelegt."
+    },
+    {
+      "id": 7,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "level": "info",
+      "action": "order_created",
+      "order_id": 7,
+      "message": "Demoauftrag angelegt."
+    },
+    {
+      "id": 6,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "level": "info",
+      "action": "order_created",
+      "order_id": 6,
+      "message": "Demoauftrag angelegt."
+    },
+    {
+      "id": 5,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "level": "info",
+      "action": "order_created",
+      "order_id": 5,
+      "message": "Demoauftrag angelegt."
+    },
+    {
+      "id": 4,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "level": "info",
+      "action": "order_created",
+      "order_id": 4,
+      "message": "Demoauftrag angelegt."
+    },
+    {
+      "id": 3,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "level": "info",
+      "action": "order_created",
+      "order_id": 3,
+      "message": "Demoauftrag angelegt."
+    },
+    {
+      "id": 2,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "level": "info",
+      "action": "order_created",
+      "order_id": 2,
+      "message": "Demoauftrag angelegt."
+    },
+    {
+      "id": 1,
+      "created_at": "2026-12-02T21:39:21.950750+00:00",
+      "level": "info",
+      "action": "order_created",
+      "order_id": 1,
+      "message": "Demoauftrag angelegt."
+    }
+  ],
+  "drafts": [],
+  "runs": [],
+  "receipts": [],
+  "settings": {
+    "schedule_enabled": "0",
+    "schedule_time": "17:00",
+    "demo_fail_next": "0"
+  }
+}

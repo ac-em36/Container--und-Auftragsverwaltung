@@ -1,0 +1,498 @@
+{
+  "schema": 1,
+  "kind": "container",
+  "options": {
+    "container_sizes": [
+      3,
+      5,
+      7,
+      10,
+      20,
+      30,
+      40
+    ],
+    "waste_types": [
+      "Baumischabfall",
+      "Bauschutt",
+      "Grünschnitt",
+      "Altholz",
+      "Papier & Pappe",
+      "Metallschrott"
+    ],
+    "statuses": {
+      "planned": "Geplant",
+      "delivered": "Gestellt",
+      "collected": "Abgeholt",
+      "completed": "Abgeschlossen",
+      "cancelled": "Storniert"
+    },
+    "transitions": {
+      "planned": [
+        "delivered",
+        "cancelled"
+      ],
+      "delivered": [
+        "collected"
+      ],
+      "collected": [
+        "completed"
+      ],
+      "completed": [],
+      "cancelled": []
+    }
+  },
+  "orders": [
+    {
+      "id": 1,
+      "number": "AU-00001",
+      "customer": "Bauwerk West GmbH",
+      "contact": "",
+      "phone": "",
+      "street": "An der Werkhalle 12",
+      "postal_code": "58453",
+      "city": "Witten",
+      "container_size": 7,
+      "waste_type": "Bauschutt",
+      "delivery_date": "2026-12-03",
+      "pickup_date": "2026-12-08",
+      "status": "planned",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-18T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "number": "AU-00002",
+      "customer": "Gartenbau Linden",
+      "contact": "",
+      "phone": "",
+      "street": "Lindenbogen 8",
+      "postal_code": "58300",
+      "city": "Wetter",
+      "container_size": 5,
+      "waste_type": "Grünschnitt",
+      "delivery_date": "2026-11-28",
+      "pickup_date": "2026-12-03",
+      "status": "delivered",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-19T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Status geändert: Gestellt",
+          "created_at": "2026-11-19T00:00:00+00:00"
+        },
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "number": "AU-00003",
+      "customer": "Hofmann Innenausbau",
+      "contact": "",
+      "phone": "",
+      "street": "Am Bauhof 24",
+      "postal_code": "58452",
+      "city": "Witten",
+      "container_size": 10,
+      "waste_type": "Baumischabfall",
+      "delivery_date": "2026-12-03",
+      "pickup_date": "2026-12-10",
+      "status": "planned",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-18T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "number": "AU-00004",
+      "customer": "Wohnbau Ruhrtal",
+      "contact": "",
+      "phone": "",
+      "street": "Ruhrtalring 31",
+      "postal_code": "58313",
+      "city": "Herdecke",
+      "container_size": 20,
+      "waste_type": "Baumischabfall",
+      "delivery_date": "2026-11-26",
+      "pickup_date": "2026-12-02",
+      "status": "delivered",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-19T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Status geändert: Gestellt",
+          "created_at": "2026-11-19T00:00:00+00:00"
+        },
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "number": "AU-00005",
+      "customer": "Tischlerei Morgenrot",
+      "contact": "",
+      "phone": "",
+      "street": "Werkstattweg 6",
+      "postal_code": "58300",
+      "city": "Wetter",
+      "container_size": 7,
+      "waste_type": "Altholz",
+      "delivery_date": "2026-12-04",
+      "pickup_date": "2026-12-11",
+      "status": "planned",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-18T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "number": "AU-00006",
+      "customer": "Metallbau Ruhrbogen",
+      "contact": "",
+      "phone": "",
+      "street": "Gewerbebogen 19",
+      "postal_code": "58454",
+      "city": "Witten",
+      "container_size": 30,
+      "waste_type": "Metallschrott",
+      "delivery_date": "2026-11-30",
+      "pickup_date": "2026-12-05",
+      "status": "delivered",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-19T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Status geändert: Gestellt",
+          "created_at": "2026-11-19T00:00:00+00:00"
+        },
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "number": "AU-00007",
+      "customer": "Privatkunde Sommer",
+      "contact": "",
+      "phone": "",
+      "street": "Sonnenstieg 4",
+      "postal_code": "58455",
+      "city": "Witten",
+      "container_size": 3,
+      "waste_type": "Bauschutt",
+      "delivery_date": "2026-12-05",
+      "pickup_date": "2026-12-09",
+      "status": "planned",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-18T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "number": "AU-00008",
+      "customer": "Logistik Westpark",
+      "contact": "",
+      "phone": "",
+      "street": "Westparkallee 17",
+      "postal_code": "58300",
+      "city": "Wetter",
+      "container_size": 40,
+      "waste_type": "Papier & Pappe",
+      "delivery_date": "2026-11-25",
+      "pickup_date": "2026-12-02",
+      "status": "collected",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-20T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Status geändert: Abgeholt",
+          "created_at": "2026-11-20T00:00:00+00:00"
+        },
+        {
+          "message": "Status geändert: Gestellt",
+          "created_at": "2026-11-19T00:00:00+00:00"
+        },
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "number": "AU-00009",
+      "customer": "Quartier am Bach",
+      "contact": "",
+      "phone": "",
+      "street": "Bachbogen 11",
+      "postal_code": "58313",
+      "city": "Herdecke",
+      "container_size": 10,
+      "waste_type": "Baumischabfall",
+      "delivery_date": "2026-12-02",
+      "pickup_date": "2026-12-07",
+      "status": "planned",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-18T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "number": "AU-00010",
+      "customer": "Grünraum Kollektiv",
+      "contact": "",
+      "phone": "",
+      "street": "Wiesenhang 22",
+      "postal_code": "58452",
+      "city": "Witten",
+      "container_size": 20,
+      "waste_type": "Grünschnitt",
+      "delivery_date": "2026-12-06",
+      "pickup_date": "2026-12-13",
+      "status": "planned",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-18T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "number": "AU-00011",
+      "customer": "Baukonzept Ufer",
+      "contact": "",
+      "phone": "",
+      "street": "Uferbogen 15",
+      "postal_code": "58300",
+      "city": "Wetter",
+      "container_size": 7,
+      "waste_type": "Bauschutt",
+      "delivery_date": "2026-11-21",
+      "pickup_date": "2026-11-28",
+      "status": "completed",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-21T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Status geändert: Abgeschlossen",
+          "created_at": "2026-11-21T00:00:00+00:00"
+        },
+        {
+          "message": "Status geändert: Abgeholt",
+          "created_at": "2026-11-20T00:00:00+00:00"
+        },
+        {
+          "message": "Status geändert: Gestellt",
+          "created_at": "2026-11-19T00:00:00+00:00"
+        },
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "number": "AU-00012",
+      "customer": "Werkraum Nord",
+      "contact": "",
+      "phone": "",
+      "street": "Nordring 9",
+      "postal_code": "58453",
+      "city": "Witten",
+      "container_size": 5,
+      "waste_type": "Altholz",
+      "delivery_date": "2026-11-23",
+      "pickup_date": "2026-11-30",
+      "status": "completed",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-21T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Status geändert: Abgeschlossen",
+          "created_at": "2026-11-21T00:00:00+00:00"
+        },
+        {
+          "message": "Status geändert: Abgeholt",
+          "created_at": "2026-11-20T00:00:00+00:00"
+        },
+        {
+          "message": "Status geändert: Gestellt",
+          "created_at": "2026-11-19T00:00:00+00:00"
+        },
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "number": "AU-00013",
+      "customer": "Hausprojekt Lichtung",
+      "contact": "",
+      "phone": "",
+      "street": "An der Lichtung 3",
+      "postal_code": "58313",
+      "city": "Herdecke",
+      "container_size": 3,
+      "waste_type": "Grünschnitt",
+      "delivery_date": "2026-12-07",
+      "pickup_date": "2026-12-12",
+      "status": "planned",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-18T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "number": "AU-00014",
+      "customer": "Projektbau Süd",
+      "contact": "",
+      "phone": "",
+      "street": "Südbogen 26",
+      "postal_code": "58454",
+      "city": "Witten",
+      "container_size": 30,
+      "waste_type": "Baumischabfall",
+      "delivery_date": "2026-12-05",
+      "pickup_date": "2026-12-15",
+      "status": "cancelled",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-19T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Status geändert: Storniert",
+          "created_at": "2026-11-19T00:00:00+00:00"
+        },
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "number": "AU-00015",
+      "customer": "Papierwerk Ufer",
+      "contact": "",
+      "phone": "",
+      "street": "Am Papierhof 7",
+      "postal_code": "58300",
+      "city": "Wetter",
+      "container_size": 40,
+      "waste_type": "Papier & Pappe",
+      "delivery_date": "2026-11-29",
+      "pickup_date": "2026-12-04",
+      "status": "delivered",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-19T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Status geändert: Gestellt",
+          "created_at": "2026-11-19T00:00:00+00:00"
+        },
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "number": "AU-00016",
+      "customer": "Sanierung Weitblick",
+      "contact": "",
+      "phone": "",
+      "street": "Höhenbogen 14",
+      "postal_code": "58455",
+      "city": "Witten",
+      "container_size": 10,
+      "waste_type": "Bauschutt",
+      "delivery_date": "2026-12-04",
+      "pickup_date": "2026-12-09",
+      "status": "planned",
+      "notes": "Fiktiver Beispielauftrag für die Projektvorstellung.",
+      "version": 1,
+      "created_at": "2026-11-18T00:00:00+00:00",
+      "updated_at": "2026-11-18T00:00:00+00:00",
+      "history": [
+        {
+          "message": "Auftrag angelegt",
+          "created_at": "2026-11-18T00:00:00+00:00"
+        }
+      ]
+    }
+  ]
+}
